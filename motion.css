@@ -1,4 +1,3 @@
-/* Interactive light and motion. Progressive enhancement for fine pointers. */
 .motion-ambient,
 .motion-cursor-ring,
 .motion-cursor-dot {
@@ -180,7 +179,6 @@
 }
 
 
-/* Preserve scroll entrance transitions while allowing interactive card tilt. */
 .signal-card.reveal{
   transition:opacity .7s var(--ease),transform .38s cubic-bezier(.18,.85,.26,1),border-color .28s ease,background .28s ease;
 }

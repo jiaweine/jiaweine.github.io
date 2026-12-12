@@ -146,7 +146,6 @@
     title.style.setProperty('--title-shift', (35 + ratio * 38).toFixed(1) + '%');
   }, { passive: true });
 
-  // A restrained, canvas-based constellation follows the pointer inside the hero.
   const canvas = document.createElement('canvas');
   canvas.className = 'motion-field';
   canvas.setAttribute('aria-hidden', 'true');

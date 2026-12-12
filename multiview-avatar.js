@@ -131,8 +131,6 @@
 
   requestAnimationFrame(tick);
 
-  // Video-first enhancement: when avatar.webm / avatar.mp4 exists, it replaces
-  // the five-view rig automatically. Until then the multiview system remains live.
   if (!document.querySelector('link[data-video-avatar-style]')) {
     const link = document.createElement('link');
     link.rel = 'stylesheet';

@@ -21,7 +21,6 @@
     return element;
   };
 
-  // A small fixed chapter meter provides orientation during long scrolls.
   const chapters = [
     hero,
     document.getElementById('profile'),
@@ -53,7 +52,6 @@
     updateChapter();
   }
 
-  // Highlight the engineering method closest to the reading position.
   const milestones = [...document.querySelectorAll('.systems-map article')];
   if (milestones.length && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
@@ -68,7 +66,6 @@
 
   if (reducedLayout()) return;
 
-  // Depth is deliberately restrained so the video stays legible.
   hero.addEventListener('pointermove', event => {
     const rect = hero.getBoundingClientRect();
     if (!rect.width || !rect.height) return;
@@ -97,7 +94,6 @@
     avatar.style.setProperty('--avatar-tilt-y', '0deg');
   }, { passive: true });
 
-  // Tapping a noninteractive part of the hero sends out a short light wave.
   hero.addEventListener('pointerdown', event => {
     if (event.pointerType && event.pointerType !== 'mouse') return;
     if (event.target.closest('a,button')) return;
@@ -109,7 +105,6 @@
     burst.addEventListener('animationend', () => burst.remove(), { once: true });
   });
 
-  // Draw a luminous flow field at a capped frame rate and resolution.
   const canvas = make('canvas', 'spectacle-canvas');
   canvas.setAttribute('aria-hidden', 'true');
   hero.prepend(canvas);
@@ -170,7 +165,6 @@
     ctx.clearRect(0, 0, w, h);
     ctx.globalCompositeOperation = 'screen';
 
-    // Curves live primarily on the right side of the hero, behind the portrait.
     for (let i = 0; i < 12; i++) {
       const phase = tick * (1 + i * .025) + i * .54;
       const upper = h * (.16 + i * .052);
@@ -198,7 +192,6 @@
       ctx.stroke();
     }
 
-    // A faint orbital signal responds to pointer position without covering type.
     if (target.inside) {
       const centerX = clamp(smoothed.x * w, w * .36, w * .92);
       const centerY = smoothed.y * h;

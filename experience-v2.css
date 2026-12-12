@@ -1,4 +1,3 @@
-/* Experience layer: tighter typography, richer spatial rhythm, more motion without touching face pixels. */
 :root{--fx-x:.5;--fx-y:.5;--section-progress:0}
 body{background:
   radial-gradient(circle at 12% 7%,rgba(108,171,194,.055),transparent 28rem),
@@ -25,7 +24,6 @@ body{background:
 .principle-section blockquote{font-size:clamp(52px,7vw,104px)!important;line-height:.82!important}
 .site-footer{padding-top:56px!important;padding-bottom:56px!important}
 
-/* HUD strip beneath the hero copy */
 .hero-instruments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:26px;max-width:650px}
 .instrument{position:relative;min-height:92px;padding:13px 13px 12px;border:1px solid rgba(180,211,225,.13);background:linear-gradient(150deg,rgba(13,19,26,.76),rgba(9,14,20,.40));overflow:hidden;backdrop-filter:blur(10px)}
 .instrument:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 0 42%,rgba(168,216,232,.055) 49%,transparent 57%);transform:translateX(-120%);animation:instrumentSweep 7s ease-in-out infinite}
@@ -37,13 +35,11 @@ body{background:
 .instrument-bars b{display:block;flex:1;min-width:3px;height:35%;background:linear-gradient(to top,rgba(168,216,232,.10),rgba(168,216,232,.72));transform-origin:bottom;animation:barBreath 2.8s ease-in-out infinite}
 .instrument-bars b:nth-child(2n){animation-delay:-.7s}.instrument-bars b:nth-child(3n){animation-delay:-1.3s}
 
-/* Ambient spatial layer */
 .fx-network{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;mask-image:linear-gradient(to bottom,rgba(0,0,0,.88),rgba(0,0,0,.22) 84%,transparent)}
 .fx-node{position:absolute;width:4px;height:4px;border-radius:50%;background:rgba(168,216,232,.52);box-shadow:0 0 0 6px rgba(168,216,232,.025),0 0 20px rgba(168,216,232,.14);animation:nodePulse 4.5s ease-in-out infinite}
 .fx-line{position:absolute;height:1px;transform-origin:left;background:linear-gradient(90deg,rgba(168,216,232,.02),rgba(168,216,232,.16),rgba(168,216,232,.02));animation:linePulse 5.8s ease-in-out infinite}
 .fx-scan{position:absolute;left:0;right:0;height:1px;top:18%;background:linear-gradient(90deg,transparent,rgba(168,216,232,.14),transparent);box-shadow:0 0 24px rgba(168,216,232,.06);animation:scanDown 9s linear infinite}
 
-/* Section visual anchors */
 .section-orbit{position:absolute;right:clamp(20px,4vw,64px);top:72px;width:118px;height:118px;border:1px solid rgba(168,216,232,.075);border-radius:50%;pointer-events:none;opacity:.8}
 .section-orbit:before,.section-orbit:after{content:"";position:absolute;border-radius:50%}
 .section-orbit:before{inset:19px;border:1px dashed rgba(168,216,232,.10);animation:spin 18s linear infinite}
@@ -51,7 +47,6 @@ body{background:
 .section-rail{position:absolute;left:clamp(20px,4vw,64px);right:clamp(20px,4vw,64px);top:52%;height:1px;background:linear-gradient(90deg,transparent,rgba(168,216,232,.055) 25%,rgba(168,216,232,.055) 75%,transparent);pointer-events:none;overflow:hidden}
 .section-rail:after{content:"";display:block;width:18%;height:100%;background:linear-gradient(90deg,transparent,rgba(215,243,255,.22),transparent);animation:railTravel 9s ease-in-out infinite}
 
-/* Cards get motion and structure instead of plain text blocks */
 .signal-card:after{content:"";position:absolute;left:24px;right:24px;bottom:20px;height:2px;background:linear-gradient(90deg,var(--cyan) 0 16%,rgba(168,216,232,.12) 16% 100%);transform-origin:left;opacity:.55}
 .signal-card:before{content:"";position:absolute;inset:-1px;background:radial-gradient(circle at calc(50% + var(--mx)*18%) calc(50% + var(--my)*18%),rgba(168,216,232,.07),transparent 33%);opacity:0;transition:opacity .3s ease;pointer-events:none}.signal-card:hover:before{opacity:1}
 .project{position:relative;overflow:hidden}
@@ -59,7 +54,6 @@ body{background:
 .project-no{position:relative}.project-no:after{content:"";position:absolute;top:22px;left:3px;width:1px;height:42px;background:linear-gradient(var(--cyan),transparent);opacity:.45;animation:signal 2.6s ease-in-out infinite}
 .systems-map article{position:relative;overflow:hidden}.systems-map article:after{content:"";position:absolute;left:0;bottom:0;height:1px;width:28%;background:linear-gradient(90deg,var(--cyan),transparent);opacity:.28;transform:scaleX(.35);transform-origin:left;transition:transform .55s var(--ease),opacity .3s}.systems-map article:hover:after{transform:scaleX(1);opacity:.65}
 
-/* cursor halo: ambient only, no custom cursor replacement */
 .fx-cursor{position:fixed;z-index:2;width:220px;height:220px;border-radius:50%;pointer-events:none;left:0;top:0;background:radial-gradient(circle,rgba(168,216,232,.055),rgba(168,216,232,.015) 34%,transparent 70%);transform:translate3d(calc(var(--cursor-x,50vw) - 110px),calc(var(--cursor-y,50vh) - 110px),0);mix-blend-mode:screen;transition:opacity .3s ease}
 
 .reveal{transform:translateY(18px);opacity:0;filter:blur(3px);transition:opacity .7s var(--ease),transform .7s var(--ease),filter .7s var(--ease)}

@@ -5,7 +5,6 @@
   --va-focus:0;
 }
 
-/* The homepage hero is video-only. Never show a static portrait while the video loads. */
 .avatar-stage .avatar-fallback,
 .va-video-backplate{
   display:none!important;

@@ -128,7 +128,6 @@ if (shell && stage) {
     state.attention = damp(state.attention, state.attentionTarget, state.active ? 6.5 : 2.2, dt);
     state.speed = damp(state.speed, 0, 4.6, dt);
 
-    // Fast pointer motion drives light first; the portrait deliberately lags so the face never feels twitchy.
     const responsiveness = 1 - clamp(state.speed / 9, 0, 0.52);
     const targetX = state.tx * responsiveness;
     const targetY = state.ty * responsiveness;
